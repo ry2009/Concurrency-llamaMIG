@@ -1,0 +1,816 @@
+{
+  "suites": [
+    {
+      "label": "port-8001",
+      "ports": [
+        8001
+      ],
+      "results": [
+        {
+          "concurrency": 8,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.4152095317840576,
+          "latency_p90": 0.4203007221221924,
+          "rps": 17.65101353935351,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 1800.4033810140581,
+          "duration": 11.330794095993042,
+          "label": "port-8001",
+          "ports": [
+            8001
+          ]
+        },
+        {
+          "concurrency": 16,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.44598817825317383,
+          "latency_p90": 0.4535253047943115,
+          "rps": 34.36091145501482,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 3504.8129684115115,
+          "duration": 5.82056736946106,
+          "label": "port-8001",
+          "ports": [
+            8001
+          ]
+        },
+        {
+          "concurrency": 32,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.4948451519012451,
+          "latency_p90": 0.5324587821960449,
+          "rps": 58.44654382169773,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 5961.547469813168,
+          "duration": 3.4219303131103516,
+          "label": "port-8001",
+          "ports": [
+            8001
+          ]
+        },
+        {
+          "concurrency": 64,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.671607255935669,
+          "latency_p90": 0.7000436782836914,
+          "rps": 82.38746842681002,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 8403.521779534622,
+          "duration": 2.427553653717041,
+          "label": "port-8001",
+          "ports": [
+            8001
+          ]
+        },
+        {
+          "concurrency": 128,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.9227390289306641,
+          "latency_p90": 1.0398368835449219,
+          "rps": 113.60209268381337,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 11587.413453748963,
+          "duration": 1.760530948638916,
+          "label": "port-8001",
+          "ports": [
+            8001
+          ]
+        }
+      ]
+    },
+    {
+      "label": "port-8002",
+      "ports": [
+        8002
+      ],
+      "results": [
+        {
+          "concurrency": 8,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.4185631275177002,
+          "latency_p90": 0.4226510524749756,
+          "rps": 17.671426960783734,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 1802.485549999941,
+          "duration": 11.317705154418945,
+          "label": "port-8002",
+          "ports": [
+            8002
+          ]
+        },
+        {
+          "concurrency": 16,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.4416651725769043,
+          "latency_p90": 0.44856715202331543,
+          "rps": 34.7114493011434,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 3540.5678287166274,
+          "duration": 5.76178765296936,
+          "label": "port-8002",
+          "ports": [
+            8002
+          ]
+        },
+        {
+          "concurrency": 32,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.5042686462402344,
+          "latency_p90": 0.564661979675293,
+          "rps": 57.12196569212498,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 5826.440500596747,
+          "duration": 3.5012800693511963,
+          "label": "port-8002",
+          "ports": [
+            8002
+          ]
+        },
+        {
+          "concurrency": 64,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.67289137840271,
+          "latency_p90": 0.6978554725646973,
+          "rps": 81.52648344752336,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 8315.701311647383,
+          "duration": 2.453190565109253,
+          "label": "port-8002",
+          "ports": [
+            8002
+          ]
+        },
+        {
+          "concurrency": 128,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.9201915264129639,
+          "latency_p90": 1.0245156288146973,
+          "rps": 115.11110751281561,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 11741.332966307193,
+          "duration": 1.7374517917633057,
+          "label": "port-8002",
+          "ports": [
+            8002
+          ]
+        }
+      ]
+    },
+    {
+      "label": "port-8003",
+      "ports": [
+        8003
+      ],
+      "results": [
+        {
+          "concurrency": 8,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.4150581359863281,
+          "latency_p90": 0.4202396869659424,
+          "rps": 17.450609181408986,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 1779.9621365037165,
+          "duration": 11.460917949676514,
+          "label": "port-8003",
+          "ports": [
+            8003
+          ]
+        },
+        {
+          "concurrency": 16,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.4370765686035156,
+          "latency_p90": 0.4513685703277588,
+          "rps": 35.14598120714511,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 3584.8900831288015,
+          "duration": 5.690551042556763,
+          "label": "port-8003",
+          "ports": [
+            8003
+          ]
+        },
+        {
+          "concurrency": 32,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.4974079132080078,
+          "latency_p90": 0.5177798271179199,
+          "rps": 58.50203929827468,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 5967.208008424018,
+          "duration": 3.418684244155884,
+          "label": "port-8003",
+          "ports": [
+            8003
+          ]
+        },
+        {
+          "concurrency": 64,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.6774625778198242,
+          "latency_p90": 0.7029910087585449,
+          "rps": 80.14275611865848,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 8174.561124103165,
+          "duration": 2.495546817779541,
+          "label": "port-8003",
+          "ports": [
+            8003
+          ]
+        },
+        {
+          "concurrency": 128,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.9397716522216797,
+          "latency_p90": 1.029520034790039,
+          "rps": 113.58266541104724,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 11585.431871926818,
+          "duration": 1.7608320713043213,
+          "label": "port-8003",
+          "ports": [
+            8003
+          ]
+        }
+      ]
+    },
+    {
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ],
+      "results": [
+        {
+          "concurrency": 8,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.5327112674713135,
+          "latency_p90": 0.5393335819244385,
+          "rps": 14.958681065214142,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 1525.7854686518424,
+          "duration": 13.370162725448608,
+          "label": "aggregate",
+          "ports": [
+            8001,
+            8002,
+            8003
+          ]
+        },
+        {
+          "concurrency": 16,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.544360876083374,
+          "latency_p90": 0.5561466217041016,
+          "rps": 28.175143451735593,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 2873.864632077031,
+          "duration": 7.098455429077148,
+          "label": "aggregate",
+          "ports": [
+            8001,
+            8002,
+            8003
+          ]
+        },
+        {
+          "concurrency": 32,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.562612771987915,
+          "latency_p90": 0.5732777118682861,
+          "rps": 51.01357192267638,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 5203.38433611299,
+          "duration": 3.920525312423706,
+          "label": "aggregate",
+          "ports": [
+            8001,
+            8002,
+            8003
+          ]
+        },
+        {
+          "concurrency": 64,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.5970816612243652,
+          "latency_p90": 0.6117672920227051,
+          "rps": 86.23438014639456,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 8795.906774932246,
+          "duration": 2.319260597229004,
+          "label": "aggregate",
+          "ports": [
+            8001,
+            8002,
+            8003
+          ]
+        },
+        {
+          "concurrency": 128,
+          "total_requests": 200,
+          "successes": 200,
+          "latency_p50": 0.663405179977417,
+          "latency_p90": 0.691082239151001,
+          "rps": 148.2184420345871,
+          "completion_tokens": 10000,
+          "prompt_tokens": 10400,
+          "tokens_per_sec": 15118.281087527885,
+          "duration": 1.3493597507476807,
+          "label": "aggregate",
+          "ports": [
+            8001,
+            8002,
+            8003
+          ]
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "concurrency": 8,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.4152095317840576,
+      "latency_p90": 0.4203007221221924,
+      "rps": 17.65101353935351,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 1800.4033810140581,
+      "duration": 11.330794095993042,
+      "label": "port-8001",
+      "ports": [
+        8001
+      ]
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.44598817825317383,
+      "latency_p90": 0.4535253047943115,
+      "rps": 34.36091145501482,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 3504.8129684115115,
+      "duration": 5.82056736946106,
+      "label": "port-8001",
+      "ports": [
+        8001
+      ]
+    },
+    {
+      "concurrency": 32,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.4948451519012451,
+      "latency_p90": 0.5324587821960449,
+      "rps": 58.44654382169773,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 5961.547469813168,
+      "duration": 3.4219303131103516,
+      "label": "port-8001",
+      "ports": [
+        8001
+      ]
+    },
+    {
+      "concurrency": 64,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.671607255935669,
+      "latency_p90": 0.7000436782836914,
+      "rps": 82.38746842681002,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 8403.521779534622,
+      "duration": 2.427553653717041,
+      "label": "port-8001",
+      "ports": [
+        8001
+      ]
+    },
+    {
+      "concurrency": 128,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.9227390289306641,
+      "latency_p90": 1.0398368835449219,
+      "rps": 113.60209268381337,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 11587.413453748963,
+      "duration": 1.760530948638916,
+      "label": "port-8001",
+      "ports": [
+        8001
+      ]
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.4185631275177002,
+      "latency_p90": 0.4226510524749756,
+      "rps": 17.671426960783734,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 1802.485549999941,
+      "duration": 11.317705154418945,
+      "label": "port-8002",
+      "ports": [
+        8002
+      ]
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.4416651725769043,
+      "latency_p90": 0.44856715202331543,
+      "rps": 34.7114493011434,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 3540.5678287166274,
+      "duration": 5.76178765296936,
+      "label": "port-8002",
+      "ports": [
+        8002
+      ]
+    },
+    {
+      "concurrency": 32,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.5042686462402344,
+      "latency_p90": 0.564661979675293,
+      "rps": 57.12196569212498,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 5826.440500596747,
+      "duration": 3.5012800693511963,
+      "label": "port-8002",
+      "ports": [
+        8002
+      ]
+    },
+    {
+      "concurrency": 64,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.67289137840271,
+      "latency_p90": 0.6978554725646973,
+      "rps": 81.52648344752336,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 8315.701311647383,
+      "duration": 2.453190565109253,
+      "label": "port-8002",
+      "ports": [
+        8002
+      ]
+    },
+    {
+      "concurrency": 128,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.9201915264129639,
+      "latency_p90": 1.0245156288146973,
+      "rps": 115.11110751281561,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 11741.332966307193,
+      "duration": 1.7374517917633057,
+      "label": "port-8002",
+      "ports": [
+        8002
+      ]
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.4150581359863281,
+      "latency_p90": 0.4202396869659424,
+      "rps": 17.450609181408986,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 1779.9621365037165,
+      "duration": 11.460917949676514,
+      "label": "port-8003",
+      "ports": [
+        8003
+      ]
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.4370765686035156,
+      "latency_p90": 0.4513685703277588,
+      "rps": 35.14598120714511,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 3584.8900831288015,
+      "duration": 5.690551042556763,
+      "label": "port-8003",
+      "ports": [
+        8003
+      ]
+    },
+    {
+      "concurrency": 32,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.4974079132080078,
+      "latency_p90": 0.5177798271179199,
+      "rps": 58.50203929827468,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 5967.208008424018,
+      "duration": 3.418684244155884,
+      "label": "port-8003",
+      "ports": [
+        8003
+      ]
+    },
+    {
+      "concurrency": 64,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.6774625778198242,
+      "latency_p90": 0.7029910087585449,
+      "rps": 80.14275611865848,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 8174.561124103165,
+      "duration": 2.495546817779541,
+      "label": "port-8003",
+      "ports": [
+        8003
+      ]
+    },
+    {
+      "concurrency": 128,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.9397716522216797,
+      "latency_p90": 1.029520034790039,
+      "rps": 113.58266541104724,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 11585.431871926818,
+      "duration": 1.7608320713043213,
+      "label": "port-8003",
+      "ports": [
+        8003
+      ]
+    },
+    {
+      "concurrency": 8,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.5327112674713135,
+      "latency_p90": 0.5393335819244385,
+      "rps": 14.958681065214142,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 1525.7854686518424,
+      "duration": 13.370162725448608,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ]
+    },
+    {
+      "concurrency": 16,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.544360876083374,
+      "latency_p90": 0.5561466217041016,
+      "rps": 28.175143451735593,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 2873.864632077031,
+      "duration": 7.098455429077148,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ]
+    },
+    {
+      "concurrency": 32,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.562612771987915,
+      "latency_p90": 0.5732777118682861,
+      "rps": 51.01357192267638,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 5203.38433611299,
+      "duration": 3.920525312423706,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ]
+    },
+    {
+      "concurrency": 64,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.5970816612243652,
+      "latency_p90": 0.6117672920227051,
+      "rps": 86.23438014639456,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 8795.906774932246,
+      "duration": 2.319260597229004,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ]
+    },
+    {
+      "concurrency": 128,
+      "total_requests": 200,
+      "successes": 200,
+      "latency_p50": 0.663405179977417,
+      "latency_p90": 0.691082239151001,
+      "rps": 148.2184420345871,
+      "completion_tokens": 10000,
+      "prompt_tokens": 10400,
+      "tokens_per_sec": 15118.281087527885,
+      "duration": 1.3493597507476807,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ]
+    },
+    {
+      "concurrency": 192,
+      "total_requests": 300,
+      "successes": 300,
+      "latency_p50": 0.762181282043457,
+      "latency_p90": 0.8061819076538086,
+      "rps": 191.98368302742824,
+      "completion_tokens": 15000,
+      "prompt_tokens": 15600,
+      "tokens_per_sec": 19582.33566879768,
+      "duration": 1.5626327991485596,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ],
+      "note": "extra"
+    },
+    {
+      "concurrency": 256,
+      "total_requests": 300,
+      "successes": 300,
+      "latency_p50": 0.8088424205780029,
+      "latency_p90": 0.8240401744842529,
+      "rps": 205.0268509982236,
+      "completion_tokens": 15000,
+      "prompt_tokens": 15600,
+      "tokens_per_sec": 20912.73880181881,
+      "duration": 1.4632229804992676,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ],
+      "note": "extra"
+    },
+    {
+      "concurrency": 384,
+      "total_requests": 450,
+      "successes": 450,
+      "latency_p50": 0.9950804710388184,
+      "latency_p90": 1.0308115482330322,
+      "rps": 260.4626412996769,
+      "completion_tokens": 22500,
+      "prompt_tokens": 23400,
+      "tokens_per_sec": 26567.189412567044,
+      "duration": 1.7276949882507324,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ],
+      "note": "extra"
+    }
+  ],
+  "extra": [
+    {
+      "concurrency": 192,
+      "total_requests": 300,
+      "successes": 300,
+      "latency_p50": 0.762181282043457,
+      "latency_p90": 0.8061819076538086,
+      "rps": 191.98368302742824,
+      "completion_tokens": 15000,
+      "prompt_tokens": 15600,
+      "tokens_per_sec": 19582.33566879768,
+      "duration": 1.5626327991485596,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ],
+      "note": "extra"
+    },
+    {
+      "concurrency": 256,
+      "total_requests": 300,
+      "successes": 300,
+      "latency_p50": 0.8088424205780029,
+      "latency_p90": 0.8240401744842529,
+      "rps": 205.0268509982236,
+      "completion_tokens": 15000,
+      "prompt_tokens": 15600,
+      "tokens_per_sec": 20912.73880181881,
+      "duration": 1.4632229804992676,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ],
+      "note": "extra"
+    },
+    {
+      "concurrency": 384,
+      "total_requests": 450,
+      "successes": 450,
+      "latency_p50": 0.9950804710388184,
+      "latency_p90": 1.0308115482330322,
+      "rps": 260.4626412996769,
+      "completion_tokens": 22500,
+      "prompt_tokens": 23400,
+      "tokens_per_sec": 26567.189412567044,
+      "duration": 1.7276949882507324,
+      "label": "aggregate",
+      "ports": [
+        8001,
+        8002,
+        8003
+      ],
+      "note": "extra"
+    }
+  ]
+}

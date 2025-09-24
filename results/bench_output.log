@@ -1,0 +1,20 @@
+port-8001 ports=8001         C=8   ok=200/200 RPS=  17.7 tok/s= 1800.4 p50=0.415s p90=0.420s
+port-8001 ports=8001         C=16  ok=200/200 RPS=  34.4 tok/s= 3504.8 p50=0.446s p90=0.454s
+port-8001 ports=8001         C=32  ok=200/200 RPS=  58.4 tok/s= 5961.5 p50=0.495s p90=0.532s
+port-8001 ports=8001         C=64  ok=200/200 RPS=  82.4 tok/s= 8403.5 p50=0.672s p90=0.700s
+port-8001 ports=8001         C=128 ok=200/200 RPS= 113.6 tok/s=11587.4 p50=0.923s p90=1.040s
+port-8002 ports=8002         C=8   ok=200/200 RPS=  17.7 tok/s= 1802.5 p50=0.419s p90=0.423s
+port-8002 ports=8002         C=16  ok=200/200 RPS=  34.7 tok/s= 3540.6 p50=0.442s p90=0.449s
+port-8002 ports=8002         C=32  ok=200/200 RPS=  57.1 tok/s= 5826.4 p50=0.504s p90=0.565s
+port-8002 ports=8002         C=64  ok=200/200 RPS=  81.5 tok/s= 8315.7 p50=0.673s p90=0.698s
+port-8002 ports=8002         C=128 ok=200/200 RPS= 115.1 tok/s=11741.3 p50=0.920s p90=1.025s
+port-8003 ports=8003         C=8   ok=200/200 RPS=  17.5 tok/s= 1780.0 p50=0.415s p90=0.420s
+port-8003 ports=8003         C=16  ok=200/200 RPS=  35.1 tok/s= 3584.9 p50=0.437s p90=0.451s
+port-8003 ports=8003         C=32  ok=200/200 RPS=  58.5 tok/s= 5967.2 p50=0.497s p90=0.518s
+port-8003 ports=8003         C=64  ok=200/200 RPS=  80.1 tok/s= 8174.6 p50=0.677s p90=0.703s
+port-8003 ports=8003         C=128 ok=200/200 RPS= 113.6 tok/s=11585.4 p50=0.940s p90=1.030s
+aggregate ports=8001,8002,8003 C=8   ok=200/200 RPS=  15.0 tok/s= 1525.8 p50=0.533s p90=0.539s
+aggregate ports=8001,8002,8003 C=16  ok=200/200 RPS=  28.2 tok/s= 2873.9 p50=0.544s p90=0.556s
+aggregate ports=8001,8002,8003 C=32  ok=200/200 RPS=  51.0 tok/s= 5203.4 p50=0.563s p90=0.573s
+aggregate ports=8001,8002,8003 C=64  ok=200/200 RPS=  86.2 tok/s= 8795.9 p50=0.597s p90=0.612s
+aggregate ports=8001,8002,8003 C=128 ok=200/200 RPS= 148.2 tok/s=15118.3 p50=0.663s p90=0.691s

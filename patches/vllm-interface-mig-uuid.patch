@@ -1,0 +1,25 @@
+--- a/vllm/platforms/interface.py
++++ b/vllm/platforms/interface.py
+@@
+-        if cls.device_control_env_var in os.environ and os.environ[
+-                cls.device_control_env_var] != "":
+-            device_ids = os.environ[cls.device_control_env_var].split(",")
+-            physical_device_id = device_ids[device_id]
+-            return int(physical_device_id)
+-        else:
+-            return device_id
++        if cls.device_control_env_var in os.environ and os.environ[
++                cls.device_control_env_var] != "":
++            device_ids = os.environ[cls.device_control_env_var].split(",")
++            physical_device_id = device_ids[device_id]
++            try:
++                return int(physical_device_id)
++            except ValueError:
++                if physical_device_id.upper().startswith("MIG-"):
++                    # vLLM expects numeric IDs; when a MIG UUID is supplied,
++                    # fall back to the first physical device (GPU 0) because
++                    # CUDA_VISIBLE_DEVICES already scopes visibility.
++                    return 0
++                raise
++        else:
++            return device_id
