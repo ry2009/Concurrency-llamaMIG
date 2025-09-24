@@ -87,4 +87,4 @@ Outputs:
 Key aggregate throughput numbers are recorded in `docs/report.md` and `results/bench_summary.md`. Aggregate round-robin RPS reaches ~148 at concurrency 128 and ~261 at concurrency 384 without server failures.
 
 ## Credits
-Prepared by Ry/assistant pairing on 2025-09-24 with ~10 GPU-hours of Shadeform usage (credits remaining: ~19.36 at the time of handoff).
+Prepared by Ry pairing on 2025-09-24 with ~10 GPU-hours of Shadeform usage (credits remaining: ~19.36 at the time of handoff).
